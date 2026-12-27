@@ -4,7 +4,7 @@
 ###
 
 <h5 data-importer="text" align="center"> Software Engineer | Developer Full Stack | Desenvolvimento Web & Sistemas<br>
-HTML/CSS · JAVA · JavaScript <br>
+HTML/CSS · JAVA · JavaScript · React · Spring Boot <br>
 Estudante de Sistemas para Internet na UEG <br>📍São Miguel do Araguaia - GO I Brasil</h5>
 
 ###
@@ -45,7 +45,7 @@ Estudante de Sistemas para Internet na UEG <br>📍São Miguel do Araguaia - GO 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
-**Back-end & Linguagens**  
+**Back-end**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)

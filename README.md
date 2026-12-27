@@ -56,18 +56,4 @@ Estudante de Sistemas para Internet na UEG <br>📍São Miguel do Araguaia - GO 
 ![Google AI Essentials](https://img.shields.io/badge/Google%20AI%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ###
-### 📊 Estatísticas no GitHub
 
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=ecambuim&show_icons=true&theme=github_dark"
-    alt="Estatísticas do GitHub"
-  />
-      
-  <img
-    height="165"
-    src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=ecambuim&layout=compact&theme=github_dark"
-    alt="Linguagens mais utilizadas"
-  />
-</div>
